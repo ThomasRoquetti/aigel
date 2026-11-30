@@ -3,10 +3,12 @@
 One-page intro to aiGel, the virtual guardian angel the bots talk to.
 Static HTML, no build step.
 
-Live at <https://aigel.rhom.is-a.bot/> once the
-[free-domains PR](https://github.com/free-domains/is-a.bot/pull/931) merges.
+This repository is superseded by
+[tomyBrain/tomyBrain.github.io](https://github.com/tomyBrain/tomyBrain.github.io),
+which serves the page at <https://tomybrain.github.io/>.
 
-GitHub Pages preview: <https://thomasroquetti.github.io/aigel/>
+The custom domain <https://aigel.rhom.is-a.bot/> is registered for the org
+site, not for this mirror.
 
 ## Run locally
 
