@@ -7,8 +7,8 @@ This repository is superseded by
 [tomyBrain/tomyBrain.github.io](https://github.com/tomyBrain/tomyBrain.github.io),
 which serves the page at <https://tomybrain.github.io/>.
 
-The custom domain <https://aigel.rhom.is-a.bot/> is registered for the org
-site, not for this mirror.
+The custom domain is not registered yet. When it is needed, add it as a
+`CNAME` record pointing at `tomybrain.github.io`.
 
 ## Run locally
 
